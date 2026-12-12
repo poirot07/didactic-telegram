@@ -1,6 +1,5 @@
 [GLOBAL_FILTER]
 
 [WORD_GROUPS]
-生活化展示
-训练状态
-男生OOTD
+视频
+新闻
